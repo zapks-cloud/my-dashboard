@@ -47,7 +47,7 @@ html[data-theme=dark] .side{background:var(--dark-2)}
 .user .av{width:36px;height:36px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center}
 html[data-theme=dark] .user .av{background:var(--yellow);color:var(--dark)}
 .user div{line-height:1.2;font-size:13px;font-weight:700}.user small{display:block;color:var(--muted);font-weight:500;font-size:11px}
-.main{padding:8px 32px 120px;max-width:1280px}
+.main{padding:8px 32px 120px;max-width:1280px;margin-inline:auto}
 .mtop{display:none}
 .bottom{display:none}
 /* primitives */
@@ -202,6 +202,7 @@ html[data-theme=dark] .chk{border-color:rgba(201,214,200,.5)}
  .card{padding:18px}
  .hero{padding:20px}.hero h1{font-size:25px}.hero .pct{font-size:36px}.hero .seg{grid-template-columns:1fr 1fr}
  .g4{grid-template-columns:1fr 1fr;gap:12px}.g2,.g3,.g21{grid-template-columns:1fr}
+ .g3.k3{grid-template-columns:repeat(3,1fr);gap:8px}.k3 .stat{min-height:96px;padding:14px}.k3 .stat .num{font-size:28px}
  .stat{min-height:130px}.stat .num{font-size:34px}
  .filters{grid-template-columns:1fr 1fr}.filters .search-f{grid-column:1/-1}
  .kan{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-14px;padding-inline:14px}
